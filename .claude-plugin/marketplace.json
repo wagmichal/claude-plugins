@@ -1,0 +1,14 @@
+{
+  "name": "wagmichal",
+  "owner": {
+    "name": "Michal Wagner"
+  },
+  "plugins": [
+    {
+      "name": "wagner-prace",
+      "source": "./plugins/wagner-prace",
+      "version": "1.0.0",
+      "description": "Osobní pracovní skilly Michala Wagnera: schůzky, nabídky, zápisy, struktura projektu."
+    }
+  ]
+}

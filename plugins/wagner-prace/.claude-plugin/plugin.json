@@ -1,0 +1,10 @@
+{
+  "name": "wagner-prace",
+  "displayName": "Wagner – pracovní skilly",
+  "version": "1.0.0",
+  "description": "Příprava schůzek, nabídky, zápisy schůzek, stakeholder update a struktura projektu _ai.",
+  "author": {
+    "name": "Michal Wagner"
+  },
+  "skills": "./skills/"
+}
